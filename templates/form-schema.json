@@ -1,0 +1,47 @@
+{
+  "form_title": "Security Incident Triage - Phishing / Adware / Scareware Intake",
+  "fields": [
+    {
+      "id": 1,
+      "question": "Impacted Hostname",
+      "type": "string",
+      "required": true,
+      "example": "CORP-LAPTOP-0492"
+    },
+    {
+      "id": 2,
+      "question": "Impacted User Email",
+      "type": "email",
+      "required": true,
+      "example": "j.doe@example.com"
+    },
+    {
+      "id": 3,
+      "question": "What happened / URL clicked?",
+      "type": "text",
+      "required": true,
+      "example": "User clicked on AD on screen; hxxp://malicious-site[.]com"
+    },
+    {
+      "id": 4,
+      "question": "When did the incident occur?",
+      "type": "datetime",
+      "required": true,
+      "example": "2026-10-14T14:30:00Z"
+    },
+    {
+      "id": 5,
+      "question": "How did it happen? (Vector)",
+      "type": "choice",
+      "options": ["Email Link", "Browser Pop-up / Scareware", "Search Engine Ad", "Messaging App", "Other"],
+      "required": true
+    },
+    {
+      "id": 6,
+      "question": "Did the user enter credentials or execute a downloaded file?",
+      "type": "choice",
+      "options": ["Entered Credentials", "Ran Downloaded File", "Both", "Neither"],
+      "required": true
+    }
+  ]
+}
